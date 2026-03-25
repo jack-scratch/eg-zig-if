@@ -2,8 +2,7 @@ const std = @import("std");
 const o = @import("o");
 
 pub fn main() !void {
-    // Prints to stderr, ignoring potential errors.
-    std.debug.print("All your {s} are belong to us.\n", .{"codebase"});
+    std.debug.print("asdf", .{"codebase"});
     try o.bufferedPrint();
 }
 
