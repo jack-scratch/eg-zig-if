@@ -2,7 +2,12 @@ const std = @import("std");
 const o = @import("o");
 
 pub fn main() !void {
-    std.debug.print("asdf", .{"codebase"});
+    const asdf: i32 = 3;
+
+    if (asdf == 3) {
+        std.debug.print("{}\n", .{asdf});
+    }
+
     try o.bufferedPrint();
 }
 
